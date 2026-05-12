@@ -1,0 +1,83 @@
+.student-dashboard-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.welcome-user{
+  font-size: 30px;
+  font-weight: 600;
+}
+.header-user{
+  display: flex;
+  justify-content: space-around;
+  gap: 1100px;
+  margin-top: 20px;
+}
+.main-block{
+  margin-top: 30px;
+  margin-inline: 40px;
+}
+.test-desc{
+  margin-left: 15px;
+}
+.user-box{
+  display: flex;
+  justify-content: center;
+}
+.sub-button button{
+  padding: 10px;
+  background-color: #256cd0;
+  height: 40px;
+  width: 100px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 17px;
+  font-weight: 300;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.sub-button button :hover{
+   background-color: #004187;
+}
+.main-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: hsl(206, 100%, 95%);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1)
+} 
+.error {
+  color: red;
+  font-weight: bold;
+}
+.space-Ava{
+  margin-inline: 50px;
+  height:1px;
+  background-color: gray;
+  margin-bottom: 30px;
+}
+.main-content h2{
+  margin-top: 20px;
+  margin-left: 30px;
+}
+.user-Icon{
+  width: 30px;
+  margin-right: 15px;
+}
+.LogOut{
+  background-color: #256cd0;
+    height: 45px;
+    width: 102px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 17px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.LogOut:hover{
+  background-color: #004187;
+}
